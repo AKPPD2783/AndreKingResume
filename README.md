@@ -1,8 +1,12 @@
-Introduction
+## Introduction
 - 
-Greetings! My name is Andre King, and I am a technology leader skilled in converting datasets into structured databases using Python and SQL. Adept at utilizing and updating Excel templates and developing Power BI dashboards. I have over 8 years experience in data analysis, digital marketing, and graphic design, with a focus on driving sales and enhancing brand identity.
+<img width="1427" height="799" alt="resume-contact-yellow" src="https://github.com/user-attachments/assets/b0d8956d-35dc-4112-ae00-58c5860dd050" />
 
-Roles and Experiences
+Greetings! My name is Andre King, and I am a Business Intelligence professional with hands-on experience developing Power BI dashboards, extracting and transforming healthcare data using SQL, and validating reporting outputs.
+Leads reporting workflows, improves data reliability, and automates repeatable processes.
+Brings a strong foundation in BI delivery and stakeholder collaboration, with a career focus on expanding into Microsoft Fabric and BI engineering.
+
+## Roles and Experiences
 -   
 
 Some of my roles include the following:
